@@ -3,7 +3,7 @@ import time
 
 TOKEN = '8887804592:AAHMnvEOgMi65zLoSMr_20FK7NOXAFx-5EQ'
 bot = telebot.TeleBot(TOKEN)
-# мой бот ссылка в тг -- @alexeyalexey123123123bot
+# мой бот ссылка в тг -- @motikstogpt_bot
 
 @bot.message_handler(commands=['start'])
 def send_welcome(message):
